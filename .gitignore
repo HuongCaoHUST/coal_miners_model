@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/
+*.egg-info/
+coal_miners_datasets-*
+*.zip
